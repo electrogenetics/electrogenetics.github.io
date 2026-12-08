@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LUMEN: Gizlilik Politikası / Privacy Policy</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; line-height: 1.6; color: #1d1f24; background: #fbfaf7; }
+  h1 { font-size: 1.6rem; margin-bottom: 0.2rem; }
+  h2 { font-size: 1.2rem; margin-top: 2.4rem; border-top: 1px solid #ddd; padding-top: 1.6rem; }
+  .date { color: #666; font-size: 0.9rem; }
+  nav a { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<h1>LUMEN: Dünün Işığı</h1>
+<p class="date">Son güncelleme / Last updated: 8 Aralık 2026 / December 8, 2026</p>
+<nav><a href="#tr">Türkçe</a><a href="#en">English</a></nav>
+
+<h2 id="tr">Gizlilik Politikası</h2>
+<p>Bu politika, Electrogenetics tarafından geliştirilen LUMEN: Dünün Işığı oyununun ("Oyun") kişisel verilerle ilgili uygulamalarını açıklar.</p>
+<p><strong>Toplanan veriler.</strong> Oyun hiçbir kişisel veri toplamaz, kaydetmez ya da paylaşmaz. Hesap oluşturma, giriş yapma, reklam, analiz ya da takip aracı yoktur.</p>
+<p><strong>Cihazda saklanan bilgiler.</strong> Oyun ilerlemen (çözülen sokaklar, toplanan anı parçaları) ve ayarların (dil, ses, kare hızı, çözünürlük) yalnızca cihazında saklanır. Bu bilgiler hiçbir sunucuya gönderilmez. Oyunu kaldırdığında silinirler.</p>
+<p><strong>İnternet.</strong> Oyun çalışmak için internete ihtiyaç duymaz ve kendi başına veri göndermez.</p>
+<p><strong>Google Play.</strong> Oyunu Google Play üzerinden indirdiğinde ya da satın aldığında Google, kendi gizlilik politikası kapsamında bilgi işleyebilir. Bu işlem bizim kontrolümüzde değildir: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></p>
+<p><strong>Çocuklar.</strong> Oyun hiç kimseden, çocuklar dahil, veri toplamaz.</p>
+<p><strong>Değişiklikler.</strong> Bu politika değişirse güncel hâli bu sayfada yayımlanır ve tarih güncellenir.</p>
+<p><strong>İletişim.</strong> Sorular için: [electrogenetics7@gmail.com]</p>
+
+<h2 id="en">Privacy Policy</h2>
+<p>This policy describes how LUMEN: The Light of Yesterday (the "Game"), developed by Electrogenetics, handles personal data.</p>
+<p><strong>Data collected.</strong> The Game does not collect, store or share any personal data. There are no accounts, sign-ins, ads, analytics or tracking tools.</p>
+<p><strong>Information stored on your device.</strong> Your progress (solved streets, memory shards) and settings (language, sound, frame rate, resolution) are stored only on your device. They are never sent to any server and are removed when you uninstall the Game.</p>
+<p><strong>Internet.</strong> The Game does not need an internet connection and does not send data on its own.</p>
+<p><strong>Google Play.</strong> When you download or buy the Game through Google Play, Google may process information under its own privacy policy, which we do not control: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></p>
+<p><strong>Children.</strong> The Game collects no data from anyone, including children.</p>
+<p><strong>Changes.</strong> If this policy changes, the new version will be posted on this page with an updated date.</p>
+<p><strong>Contact.</strong> Questions: [electrogenetics7@gmail.com]</p>
+</body>
+</html>
